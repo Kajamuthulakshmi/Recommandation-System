@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple Recommendation System</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Simple Recommendation System</h1>
+        <div class="preference-section">
+            <h2>Select Your Preferences</h2>
+            <form id="preferencesForm">
+                <label>
+                    <input type="checkbox" name="genre" value="Action" /> Action
+                </label>
+                <label>
+                    <input type="checkbox" name="genre" value="Comedy" /> Comedy
+                </label>
+                <label>
+                    <input type="checkbox" name="genre" value="Drama" /> Drama
+                </label>
+                <label>
+                    <input type="checkbox" name="genre" value="Sci-Fi" /> Sci-Fi
+                </label>
+                <label>
+                    <input type="checkbox" name="genre" value="Romance" /> Romance
+                </label>
+                <br />
+                <button type="submit">Get Recommendations</button>
+            </form>
+        </div>
+        <div class="recommendation-section">
+            <h2>Recommended Items</h2>
+            <ul id="recommendationsList"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
